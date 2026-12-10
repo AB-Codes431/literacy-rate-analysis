@@ -28,4 +28,4 @@ Python, pandas, Matplotlib, Google Colab
 ## How to run
 1. Download the dataset from the Kaggle link above.
 2. Open `literacy_rate_analysis.ipynb` in Google Colab.
-3. Upload the data file and click **Runtime → Run all**.
+3. Upload the data file as `India.csv` and click **Runtime → Run all**.
